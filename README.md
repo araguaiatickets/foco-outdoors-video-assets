@@ -1,0 +1,1 @@
+# foco-outdoors-video-assets
